@@ -1,5 +1,7 @@
 Welcome to the CameraTrack wiki! This wiki provides information related to the CameraTrack project. This project aims to develop a system to provide automated time lapse DSLR photography with the camera body on a moving platform.
 
+![](https://lh3.googleusercontent.com/-VxkXKvC0UA4/VVEkz0jf6cI/AAAAAAAAC9o/a_3TBI3Lpwo/s2048/CameraTrack1.jpg)
+
 #Project Aim
 This project does not aim to do anything exciting new, put simply it's an interesting learning experience with a beneficial end goal and the collaborators first experience with a GitHub collaborative project.
 
