@@ -8,5 +8,7 @@ One particular aim is to allow the user to configure the system with a time laps
 #Supporting Hardware
 A bespoke hardware platform was found for use with this software project. It was part of a defunct 3D printer that we have modified for the purpose. It has one primary stepper motor which drives a belt driven platform which is mounted on rails. As the stepper motor rotates the belts pull the platform from one end to the other. A second motor and rotation platform will be added to this platform to allow for rotation of the camera body about the vertical axis as the camera moves back and forth along the rails.
 
+The system will be powered using a 12V car battery. The battery will provide the power to run both the Arduino and the stepper motors.
+
 #Project Scope
 This GitHub project specifically provides the source code which when built and loaded onto an [http://www.arduino.cc/en/Main/ArduinoBoardDuemilanove](Arduino Duemilanove) equipped with an [AdaFruit Motor Shield V2.3](https://www.adafruit.com/products/1438) and the appropriate wiring to the track hardware will drive the CameraTrack system to the [user requirements](https://github.com/tombarks/CameraTrack/wiki/Camera-Track-Requirements-Specification).
