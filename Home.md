@@ -12,5 +12,7 @@ A bespoke hardware platform was found for use with this software project. It was
 
 The system will be powered using a 12V car battery. The battery will provide the power to run both the Arduino and the stepper motors.
 
+![](https://lh3.googleusercontent.com/-86J8pV1AEvY/VVEkztd0UAI/AAAAAAAAC9s/eR1GHRUDK3w/s2048/CameraTrack2.jpg)
+
 #Project Scope
 This GitHub project specifically provides the source code which when built and loaded onto an [http://www.arduino.cc/en/Main/ArduinoBoardDuemilanove](Arduino Duemilanove) equipped with an [AdaFruit Motor Shield V2.3](https://www.adafruit.com/products/1438) and the appropriate wiring to the track hardware will drive the CameraTrack system to the [user requirements](https://github.com/tombarks/CameraTrack/wiki/Camera-Track-Requirements-Specification).
