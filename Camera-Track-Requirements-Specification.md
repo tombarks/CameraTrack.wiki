@@ -17,5 +17,5 @@ The Track will have several programs built into the onboard memory that will be 
 To this end, there is also a requirement for a software to program the motion of the track visually. Multiple graphs will illustrate the translation and rotation of the Camera. This tool will then generate data that can then be stored on the controllers memory.
 
 ###Technical Specifications
-The Track will be controlled by an [Arduino Duemilanove](https://github.com/tombarks/CameraTrack/wiki/Arduino%20Duemilanove)Arduino duemilanove with a Adafruit motorshield. Powered by a 12V battery.
+The Track will be controlled by an [Arduino Duemilanove](https://github.com/tombarks/CameraTrack/wiki/Arduino%20Duemilanove) with a Adafruit motorshield. Powered by a 12V battery.
 
