@@ -16,10 +16,10 @@ The Track will have several programs built into the onboard memory that will be 
 To this end, there is also a requirement for a software to program the motion of the track visually. Multiple graphs will illustrate the translation and rotation of the Camera. This tool will then generate data that can then be stored on the controllers memory.
 
 ###Functional Requirements for CameraTrack V1.0
-1.0 - Provide a DSLR camera mount to a moveable platform
-1.1 - Provide linear motion of the camera along a horizontal vector over at least 60cm in forwards and reverse directions
-1.2 - Provide rotational motion of the camera about the vertical over at least 120 degrees
-1.3 - Provide automatic triggering of the camera autofocus
-1.4 - Provide automatic triggering of the camera shutter
-1.5 - Provide a facility for loading of customisable user profiles for automatic motion and camera autofocus and shutter control
-1.6 - Run from a portable battery to allow for use away from mains electrical power
++1.0 - Provide a DSLR camera mount to a moveable platform
++1.1 - Provide linear motion of the camera along a horizontal vector over at least 60cm in forwards and reverse directions
++1.2 - Provide rotational motion of the camera about the vertical over at least 120 degrees
++1.3 - Provide automatic triggering of the camera autofocus
++1.4 - Provide automatic triggering of the camera shutter
++1.5 - Provide a facility for loading of customisable user profiles for automatic motion and camera autofocus and shutter control
++1.6 - Run from a portable battery to allow for use away from mains electrical power
