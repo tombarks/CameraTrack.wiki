@@ -1,1 +1,2 @@
-Add some info
+###Technical Specifications
+The Track will be controlled by an [Arduino Duemilanove](https://github.com/tombarks/CameraTrack/wiki/Arduino%20Duemilanove) with a Adafruit motorshield. Powered by a 12V battery.
