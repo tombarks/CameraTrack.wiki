@@ -2,7 +2,7 @@
 ## Introduction
 
 ###1.1 Purpose
-This document outlines the specifications and requirements of the Camera Track system being developed. The system will aid in the production of high quality visuals in the form of time-lapse photography sequences, and, if possible, panning video.
+This document outlines the high level functional requirements of the Camera Track system being developed. The system will aid in the production of high quality visuals in the form of time-lapse photography sequences, and, if possible, panning video.
 
 The track will help maintain a steady motion vector throughout, eliminating camera shake caused by wind, mechanical noise, and any human interaction. Ultimately resulting in a more consistent and polished production.
 
