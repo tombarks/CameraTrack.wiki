@@ -14,7 +14,7 @@ To this end, there is also a requirement for a software to program the motion of
 
 #Functional Requirements for CameraTrack V1.0
 1. Provide a DSLR camera mount to a moveable platform
-2. Provide linear motion of the camera along a horizontal vector over at least 60cm in forwards and reverse directions
+2. Provide linear motion of the platform and camera along a horizontal vector over at least 60cm in forwards and reverse directions
 3. Provide rotational motion of the camera about the vertical over at least 120 degrees
 4. Provide automatic triggering of the camera autofocus
 5. Provide automatic triggering of the camera shutter
