@@ -18,5 +18,5 @@ To this end, there is also a requirement for a software to program the motion of
 3. Provide rotational motion of the camera about the vertical over at least 120 degrees
 4. Provide automatic triggering of the camera autofocus
 5. Provide automatic triggering of the camera shutter
-6. Provide a facility for loading of customisable user profiles for automatic motion and camera autofocus and shutter control
+6. Provide a facility for loading of customisable user profiles for automatic timed motion and camera autofocus and shutter events
 7. Operate away from mains electrical power
