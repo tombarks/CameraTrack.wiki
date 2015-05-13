@@ -1,7 +1,4 @@
-# Camera Track Software Requirements Specification
-## Introduction
-
-###1.1 Purpose and Scope
+#1 Purpose and Scope
 This document outlines the high level functional requirements of the CameraTrack system being developed. The system will aid in the production of high quality visuals in the form of time-lapse photography sequences and if possible panning video.
 
 The track will help maintain a steady motion vector throughout, eliminating camera shake caused by wind, mechanical noise, and any human interaction. Ultimately resulting in a more consistent and polished production.
@@ -15,7 +12,7 @@ The Track will enable the camera to Truck, Dolly (within a limited space) and Pa
 The Track will have several programs built into the onboard memory that will be selectable with a simple indicator of what program is running. These programs will be able to be created and loaded onto the micro-controller.
 To this end, there is also a requirement for a software to program the motion of the track visually. Multiple graphs will illustrate the translation and rotation of the Camera. This tool will then generate data that can then be stored on the controllers memory.
 
-###Functional Requirements for CameraTrack V1.0
+#2 Functional Requirements for CameraTrack V1.0
 1. Provide a DSLR camera mount to a moveable platform
 2. Provide linear motion of the camera along a horizontal vector over at least 60cm in forwards and reverse directions
 3. Provide rotational motion of the camera about the vertical over at least 120 degrees
